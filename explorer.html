@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lobe explorer · newborn thymus lobe 10</title>
+<link rel="stylesheet" href="assets/site.css"></head>
+<body class="dark">
+<nav class="top"><span class="brand">Thymus spatial proteomics · lobe 10</span>
+  <a href="index.html">Pipeline</a><a class="here" href="explorer.html">Lobe explorer</a><a href="umap.html">UMAP</a></nav>
+<div class="app">
+  <aside class="side">
+    <h4>Cell types (right of the bar)</h4>
+    <div style="display:flex;gap:6px;margin-bottom:6px"><button id="all">all</button><button id="none">none</button></div>
+    <div id="tree"></div>
+    <h4>Opacity</h4><input id="opacity" type="range" min="0" max="100" value="100">
+    <p class="note" style="color:#8a8a8a">Numbers = objects. Stroma classes are areas, not cells. A non-T pixel claimed by
+      two cell types was dropped by step 07 and stays empty.</p>
+  </aside>
+  <div id="vp">
+    <div class="layer" id="layerL"><div class="stage" id="stageL"><canvas id="mix"></canvas></div></div>
+    <div class="layer" id="layerR"><div class="stage" id="stageR">
+      <img src="data/layers/region.png" alt="" style="image-rendering:pixelated"><canvas id="cls"></canvas></div></div>
+    <div id="bar"></div>
+    <span class="sidelabel" style="left:10px">channels</span>
+    <span class="sidelabel" style="right:10px;top:40px">cell types</span>
+    <div id="scale"></div><div id="status">loading …</div>
+  </div>
+  <aside class="side right">
+    <h4>Selected object</h4><div id="info"><p class="note" style="color:#8a8a8a">Click an object on the right side of the bar.</p></div>
+    <h4>Channels (left of the bar)</h4>
+    <div style="display:flex;gap:6px;align-items:center;margin-bottom:6px"><span>brightness</span>
+      <input id="gain" type="range" min="50" max="300" value="100"></div>
+    <button id="fit" style="margin-bottom:8px">fit lobe</button>
+    <div id="channels"></div>
+    <h4>Runs shown</h4><div id="runs" class="note" style="color:#8a8a8a"></div>
+    <p class="note" style="color:#8a8a8a">Channels: the BM3D-denoised final images (artifact pixels removed = black),
+      each scaled to its 0.5–99.8th percentile over the tissue; display only. Drag to pan, wheel to zoom, drag the bar.</p>
+  </aside>
+</div>
+<script src="assets/explorer.js"></script>
+</body></html>

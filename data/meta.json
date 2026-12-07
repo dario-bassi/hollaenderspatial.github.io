@@ -1,0 +1,514 @@
+{
+ "lobe": "DevCxS4 newborn lobe 10",
+ "width": 3320,
+ "height": 4694,
+ "um_per_px": 0.50723,
+ "families": [
+  "stroma",
+  "tcells",
+  "ctec",
+  "mtec",
+  "nont"
+ ],
+ "runs": {
+  "mTEC states (step 06)": "mtec_gradient_otsu_2026-12-05_1",
+  "cTEC states (step 09)": "ctec_states_2026-12-05_2",
+  "thymocytes (step 08)": "thymocytes_2026-12-01_1",
+  "non-T cells (step 07)": "non_t_2026-12-03_1",
+  "stroma (step 10)": "stroma_2026-12-01_1"
+ },
+ "tree": [
+  {
+   "name": "TECs",
+   "children": [
+    {
+     "name": "mTEC",
+     "children": [
+      {
+       "name": "mTEC hi Aire+",
+       "family": "mtec",
+       "cat": 0
+      },
+      {
+       "name": "mTEC lo",
+       "family": "mtec",
+       "cat": 1
+      },
+      {
+       "name": "mTEC hi",
+       "family": "mtec",
+       "cat": 2
+      },
+      {
+       "name": "post-Aire (Aire nucleus)",
+       "family": "mtec",
+       "cat": 3
+      },
+      {
+       "name": "intertypical TEC",
+       "family": "mtec",
+       "cat": 4
+      },
+      {
+       "name": "unassigned",
+       "family": "mtec",
+       "cat": 5
+      },
+      {
+       "name": "mTEC lo post-Aire",
+       "family": "mtec",
+       "cat": 6
+      }
+     ]
+    },
+    {
+     "name": "cTEC",
+     "children": [
+      {
+       "name": "immature",
+       "family": "ctec",
+       "cat": 0
+      },
+      {
+       "name": "semimature A (Ly51 hi MHC-II lo)",
+       "family": "ctec",
+       "cat": 1
+      },
+      {
+       "name": "semimature B (Ly51 lo MHC-II hi)",
+       "family": "ctec",
+       "cat": 2
+      },
+      {
+       "name": "mature",
+       "family": "ctec",
+       "cat": 3
+      },
+      {
+       "name": "no class",
+       "family": "ctec",
+       "cat": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "T cells",
+   "children": [
+    {
+     "name": "DN",
+     "family": "tcells",
+     "cat": 0
+    },
+    {
+     "name": "DP",
+     "children": [
+      {
+       "name": "DP early",
+       "family": "tcells",
+       "cat": 1
+      },
+      {
+       "name": "DP early-like, TCRb hi",
+       "family": "tcells",
+       "cat": 2
+      },
+      {
+       "name": "DP pre-selection",
+       "family": "tcells",
+       "cat": 3
+      },
+      {
+       "name": "DP transitional",
+       "family": "tcells",
+       "cat": 4
+      },
+      {
+       "name": "DP post-selection",
+       "family": "tcells",
+       "cat": 5
+      },
+      {
+       "name": "DP other",
+       "family": "tcells",
+       "cat": 6
+      }
+     ]
+    },
+    {
+     "name": "ISP8",
+     "family": "tcells",
+     "cat": 7
+    },
+    {
+     "name": "SP4",
+     "family": "tcells",
+     "cat": 8
+    },
+    {
+     "name": "SP8",
+     "family": "tcells",
+     "cat": 9
+    },
+    {
+     "name": "Treg lineage",
+     "family": "tcells",
+     "cat": 10
+    },
+    {
+     "name": "negative selection / agonist-selected",
+     "family": "tcells",
+     "cat": 11
+    },
+    {
+     "name": "gamma-delta T",
+     "children": [
+      {
+       "name": "gamma-delta T",
+       "family": "tcells",
+       "cat": 12
+      },
+      {
+       "name": "developing gamma-delta T",
+       "family": "tcells",
+       "cat": 13
+      }
+     ]
+    },
+    {
+     "name": "recirculating",
+     "family": "tcells",
+     "cat": 14
+    },
+    {
+     "name": "other",
+     "children": [
+      {
+       "name": "inconclusive (cannot assign a population)",
+       "family": "tcells",
+       "cat": 15
+      },
+      {
+       "name": "non-thymocyte (CD4- CD8a-)",
+       "family": "tcells",
+       "cat": 16
+      },
+      {
+       "name": "non-T (occupied)",
+       "family": "tcells",
+       "cat": 17
+      },
+      {
+       "name": "Helios+ (occupied)",
+       "family": "tcells",
+       "cat": 18
+      },
+      {
+       "name": "2+ rare labels",
+       "family": "tcells",
+       "cat": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "non-T cells",
+   "children": [
+    {
+     "name": "DCs",
+     "children": [
+      {
+       "name": "DC1",
+       "family": "nont",
+       "cat": 0
+      },
+      {
+       "name": "cDC2",
+       "children": [
+        {
+         "name": "cDC2 (DC2 subset)",
+         "family": "nont",
+         "cat": 1
+        },
+        {
+         "name": "cDC2 (other)",
+         "family": "nont",
+         "cat": 2
+        }
+       ]
+      },
+      {
+       "name": "pDC",
+       "children": [
+        {
+         "name": "pDC: Siglec H + PDCA1 + B220",
+         "family": "nont",
+         "cat": 3
+        }
+       ]
+      },
+      {
+       "name": "CD11c+ other (not DC1 / cDC2 / pDC)",
+       "family": "nont",
+       "cat": 7
+      }
+     ]
+    },
+    {
+     "name": "B cell",
+     "family": "nont",
+     "cat": 8
+    },
+    {
+     "name": "Macrophages",
+     "children": [
+      {
+       "name": "MP: DC-like MP (CD11c + SIRPa + CD68 or CD206)",
+       "family": "nont",
+       "cat": 9
+      },
+      {
+       "name": "MP: CD68+ CD206- (cortical)",
+       "family": "nont",
+       "cat": 10
+      },
+      {
+       "name": "MP: CD206+ CD68-",
+       "family": "nont",
+       "cat": 11
+      },
+      {
+       "name": "MP: CD68+ CD206+ (same-cell pair)",
+       "family": "nont",
+       "cat": 12
+      }
+     ]
+    },
+    {
+     "name": "Neutrophils",
+     "children": [
+      {
+       "name": "neutrophil",
+       "family": "nont",
+       "cat": 13
+      },
+      {
+       "name": "neutrophil at a vessel",
+       "family": "nont",
+       "cat": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vessels / stroma (areas)",
+   "children": [
+    {
+     "name": "1 ERTR7+ PDPN+ CD31-",
+     "family": "stroma",
+     "cat": 0
+    },
+    {
+     "name": "2 ERTR7+ PDPN- CD31-",
+     "family": "stroma",
+     "cat": 1
+    },
+    {
+     "name": "4 CD31+ blood vessel",
+     "family": "stroma",
+     "cat": 2
+    }
+   ]
+  }
+ ],
+ "channels": [
+  {
+   "name": "DAPI",
+   "file": "data/channels/DAPI.webp"
+  },
+  {
+   "name": "c-kit",
+   "file": "data/channels/c_kit.webp"
+  },
+  {
+   "name": "p63",
+   "file": "data/channels/p63.webp"
+  },
+  {
+   "name": "CCL21",
+   "file": "data/channels/CCL21.webp"
+  },
+  {
+   "name": "CD8a",
+   "file": "data/channels/CD8a.webp"
+  },
+  {
+   "name": "CD45R/B220",
+   "file": "data/channels/CD45R_B220.webp"
+  },
+  {
+   "name": "Aire",
+   "file": "data/channels/Aire.webp"
+  },
+  {
+   "name": "CD19",
+   "file": "data/channels/CD19.webp"
+  },
+  {
+   "name": "TCRgd",
+   "file": "data/channels/TCRgd.webp"
+  },
+  {
+   "name": "Foxp3",
+   "file": "data/channels/Foxp3.webp"
+  },
+  {
+   "name": "CD69",
+   "file": "data/channels/CD69.webp"
+  },
+  {
+   "name": "CD86",
+   "file": "data/channels/CD86.webp"
+  },
+  {
+   "name": "PD1",
+   "file": "data/channels/PD1.webp"
+  },
+  {
+   "name": "ICOS",
+   "file": "data/channels/ICOS.webp"
+  },
+  {
+   "name": "CD45",
+   "file": "data/channels/CD45.webp"
+  },
+  {
+   "name": "CD11c",
+   "file": "data/channels/CD11c.webp"
+  },
+  {
+   "name": "SIRPa",
+   "file": "data/channels/SIRPa.webp"
+  },
+  {
+   "name": "PDCA1",
+   "file": "data/channels/PDCA1.webp"
+  },
+  {
+   "name": "XCR1",
+   "file": "data/channels/XCR1.webp"
+  },
+  {
+   "name": "Siglec H",
+   "file": "data/channels/Siglec_H.webp"
+  },
+  {
+   "name": "CD68",
+   "file": "data/channels/CD68.webp"
+  },
+  {
+   "name": "Ly51",
+   "file": "data/channels/Ly51.webp"
+  },
+  {
+   "name": "Ki67",
+   "file": "data/channels/Ki67.webp"
+  },
+  {
+   "name": "CD71",
+   "file": "data/channels/CD71.webp"
+  },
+  {
+   "name": "Ly6g",
+   "file": "data/channels/Ly6g.webp"
+  },
+  {
+   "name": "Helios",
+   "file": "data/channels/Helios.webp"
+  },
+  {
+   "name": "CD25",
+   "file": "data/channels/CD25.webp"
+  },
+  {
+   "name": "Sca1",
+   "file": "data/channels/Sca1.webp"
+  },
+  {
+   "name": "CD5",
+   "file": "data/channels/CD5.webp"
+  },
+  {
+   "name": "CD62L",
+   "file": "data/channels/CD62L.webp"
+  },
+  {
+   "name": "K10",
+   "file": "data/channels/K10.webp"
+  },
+  {
+   "name": "CD31",
+   "file": "data/channels/CD31.webp"
+  },
+  {
+   "name": "CD24",
+   "file": "data/channels/CD24.webp"
+  },
+  {
+   "name": "ERTR7",
+   "file": "data/channels/ERTR7.webp"
+  },
+  {
+   "name": "CD4",
+   "file": "data/channels/CD4.webp"
+  },
+  {
+   "name": "CD11b",
+   "file": "data/channels/CD11b.webp"
+  },
+  {
+   "name": "CD49f",
+   "file": "data/channels/CD49f.webp"
+  },
+  {
+   "name": "MHC II",
+   "file": "data/channels/MHC_II.webp"
+  },
+  {
+   "name": "PIGR",
+   "file": "data/channels/PIGR.webp"
+  },
+  {
+   "name": "CD206",
+   "file": "data/channels/CD206.webp"
+  },
+  {
+   "name": "PDPN",
+   "file": "data/channels/PDPN.webp"
+  },
+  {
+   "name": "TCRb",
+   "file": "data/channels/TCRb.webp"
+  },
+  {
+   "name": "CD44",
+   "file": "data/channels/CD44.webp"
+  },
+  {
+   "name": "K14",
+   "file": "data/channels/K14.webp"
+  },
+  {
+   "name": "K8",
+   "file": "data/channels/K8.webp"
+  }
+ ],
+ "default_channels": {
+  "DAPI": "#3b5bdb",
+  "K14": "#2f9e44",
+  "K8": "#e03131"
+ }
+}

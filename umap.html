@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMAP · newborn thymus lobe 10</title>
+<link rel="stylesheet" href="assets/site.css"></head>
+<body>
+<nav class="top"><span class="brand">Thymus spatial proteomics · lobe 10</span>
+  <a href="index.html">Pipeline</a><a href="explorer.html">Lobe explorer</a><a class="here" href="umap.html">UMAP</a></nav>
+<main class="doc" style="max-width:1500px">
+  <h1>UMAP of the TEC states</h1>
+  <p class="lead">Each point is one cell, placed by the UMAP the step computed from the cell's marker levels. Hover a point
+    to find the cell in the lobe, or hover a cell in the lobe to find its point.</p>
+  <p class="note">The states are defined by rules on the same markers, so cells of one state lying together on the UMAP is
+    expected and does not validate the rules.</p>
+
+  <section id="mtec">
+    <h2>mTEC <span class="note">(step 06)</span></h2>
+    <div class="ctrl"></div><div class="legend"></div>
+    <div class="upair" style="position:relative">
+      <div class="upanel"><canvas class="umap"></canvas></div>
+      <div class="upanel"><canvas class="map"></canvas></div>
+      <div class="tip"></div>
+    </div>
+    <p class="loading note">loading …</p>
+  </section>
+
+  <section id="ctec">
+    <h2>cTEC <span class="note">(step 09)</span></h2>
+    <div class="ctrl"></div><div class="legend"></div>
+    <div class="upair" style="position:relative">
+      <div class="upanel"><canvas class="umap"></canvas></div>
+      <div class="upanel"><canvas class="map"></canvas></div>
+      <div class="tip"></div>
+    </div>
+    <p class="loading note">loading …</p>
+  </section>
+</main>
+<script src="assets/umap.js"></script>
+</body></html>

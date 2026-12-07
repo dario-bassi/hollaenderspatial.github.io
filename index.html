@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spatial proteomics of the newborn thymus · lobe 10</title>
+<link rel="stylesheet" href="assets/site.css"></head>
+<body>
+<nav class="top"><span class="brand">Thymus spatial proteomics · lobe 10</span>
+  <a class="here" href="index.html">Pipeline</a><a href="explorer.html">Lobe explorer</a><a href="umap.html">UMAP</a></nav>
+<main class="doc">
+  <h1>Spatial proteomics of the newborn mouse thymus</h1>
+  <p class="lead">One section of a newborn mouse thymus stained with a 45-marker PhenoCycler (CODEX) panel
+    (0.507 µm per pixel), and the pipeline that turns the images into cells and cell states, shown on one lobe (lobe 10).</p>
+  <div class="cards">
+    <div class="card"><h3><a href="explorer.html">Lobe explorer →</a></h3>
+      The whole lobe: any of the 45 channels on one side of a movable bar, the cell types on the other. Filter TECs
+      (mTEC / cTEC states), T cells, non-T cells and stroma; click an object for its values.</div>
+    <div class="card"><h3><a href="umap.html">UMAP →</a></h3>
+      The mTEC and cTEC UMAPs next to the lobe, coloured by state or by two groups (mTEC hi vs lo; cTEC maturation).</div>
+  </div>
+
+  <h2>The pipeline</h2>
+  <figure><img class="light" src="assets/pipeline_schema.png" alt="Pipeline scheme: data preparation, single cell
+    profiling, stroma, neighborhood clustering and cell-cell interactions"></figure>
+
+  <h3>Data preparation</h3>
+  <p>The PhenoCycler scans are converted to OME-TIFF and every channel is read by its marker name. Lobes are found on
+    DAPI and their border is set on the ERTR7 capsule. Staining artifacts and the capsule are masked per channel from a
+    seed point and a polygon drawn by hand; those pixels are set to zero in the final images and treated as unknown in
+    every statistic. The final images are then denoised (BM3D).</p>
+
+  <h3>Single cell profiling</h3>
+  <p>Cells are segmented with Cellpose on CD45 + DAPI, and the TEC nuclei are found on Np63 and Aire. The lobe is split
+    into cortex and medulla from the thymocyte density (CD4 / CD8a). The K14 and K8 keratin networks define the TECs:
+    mTEC = K14 network in the medulla, cTEC = K8 network in the cortex. Each TEC cell grows from its nucleus along the
+    network, and its markers give its state (mTEC: MHC-II hi / lo, Aire, intertypical, post-Aire; cTEC: immature,
+    semimature, mature). Non-T cells (DC1, cDC2, pDC, B cells, neutrophils, macrophages) and the thymocyte populations
+    (DN, DP stages, SP4, SP8, Treg, γδ T, …) are called from their own markers.</p>
+
+  <h3>Stroma</h3>
+  <p>ERTR7+ fibroblast areas (PDPN+ or PDPN−) and the CD31+ vessel wall, measured as areas, not as cells.</p>
+
+  <h3>Neighborhood clustering and cell–cell interactions <span class="note">(planned)</span></h3>
+  <p>All cells and areas go into one feature matrix, the input for neighborhood clustering, region composition across
+    samples and cell–cell interaction analysis (whole tissue and per region).</p>
+
+  <p class="note" style="margin-top:36px">Work in progress. Most values were calibrated on this lobe and are not yet
+    checked on other lobes or datasets.</p>
+</main>
+</body></html>
