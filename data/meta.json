@@ -13,7 +13,7 @@
  "runs": {
   "mTEC states (step 06)": "mtec_gradient_otsu_2026-12-05_1",
   "cTEC states (step 09)": "ctec_states_2026-12-05_2",
-  "thymocytes (step 08)": "thymocytes_2026-12-01_1",
+  "thymocytes (step 08)": "thymocytes_2026-12-07_1",
   "non-T cells (step 07)": "non_t_2026-12-03_1",
   "stroma (step 10)": "stroma_2026-12-01_1"
  },
